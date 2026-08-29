@@ -1,0 +1,8 @@
+{
+  "name": "voxera-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "bun index.js"
+  }
+}
